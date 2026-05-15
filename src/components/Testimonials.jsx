@@ -20,8 +20,8 @@ const Testimonials = () => {
     <section className="section section-bg-beige">
       <div className="container">
         <div className="text-center" style={{ marginBottom: 'var(--spacing-lg)' }}>
-          <span className="section-eyebrow">Words of Trust</span>
-          <h2>A Meaningful Experience</h2>
+          <span className="section-eyebrow">నమ్మకమైన మాటలు <span style={{ opacity: 0.5, margin: '0 8px' }}>|</span> Words of Trust</span>
+          <h2>నమ్మకమైన అనుభవాలు <br /> Trusted Experiences</h2>
         </div>
         
         <div className="testimonials-grid">

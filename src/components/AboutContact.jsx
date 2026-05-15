@@ -9,8 +9,8 @@ const AboutContact = () => {
         <div className="ac-container">
           
           <div className="about-block">
-            <span className="section-eyebrow">About Us</span>
-            <h2>A Heritage of Heavenly Guidance</h2>
+            <span className="section-eyebrow">మా గురించి <span style={{ opacity: 0.5, margin: '0 8px' }}>|</span> About Us</span>
+            <h2>ఆధ్యాత్మిక వారసత్వం <br /> A Heritage of Heavenly Guidance</h2>
             <p className="about-desc">
               We are a personalized spiritual documentation and keepsake brand dedicated to preserving meaningful life moments through astrology and traditional wisdom. Every chart is calculated with precision, and every report is designed with love to provide clarity, comfort, and a premium gifting experience.
             </p>
@@ -18,8 +18,12 @@ const AboutContact = () => {
 
           <div className="contact-block">
             <div className="contact-card" id="horoscope-form">
-              <h3>Request Your Horoscope</h3>
-              <p>Fill out the details below, or reach out directly for consultation assistance.</p>
+              <h3>జాతకం అభ్యర్థించండి <br /> Request Your Horoscope</h3>
+              <p>
+                Fill out the details below, or reach out directly for consultation assistance.
+                <br />
+                <span style={{ fontSize: '0.9em', color: 'var(--color-text-muted)' }}>కింది వివరాలను పూరించండి లేదా జ్యోతిష్య సలహాల కోసం నేరుగా మమ్మల్ని సంప్రదించండి.</span>
+              </p>
               
               <div className="contact-links">
                 <a href="#" className="contact-link whatsapp">
@@ -66,7 +70,7 @@ const AboutContact = () => {
                   <input type="email" placeholder="Email Address / Phone" required className="form-input" />
                   
                   <button type="submit" className="btn btn-primary" style={{ width: '100%', marginTop: '8px' }}>
-                    Request Horoscope
+                    Request Horoscope &nbsp;|&nbsp; జాతకం అభ్యర్థించండి
                   </button>
                 </form>
               </div>

@@ -62,9 +62,23 @@
 
 .hero-cta-group {
   display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  align-items: center;
+}
+
+.dual-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+
+.secondary-cta-group {
+  display: flex;
+  flex-wrap: wrap;
   gap: var(--spacing-sm);
   justify-content: center;
-  flex-wrap: wrap;
 }
 
 @media (max-width: 768px) {
