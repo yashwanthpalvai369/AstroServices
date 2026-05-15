@@ -1,0 +1,124 @@
+.ac-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+}
+
+@media (min-width: 992px) {
+  .ac-container {
+    grid-template-columns: 1fr 1fr;
+    align-items: flex-start;
+  }
+}
+
+.about-block {
+  padding: var(--spacing-md) 0;
+}
+
+.about-desc {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--color-text-dark);
+}
+
+.contact-card {
+  background-color: var(--color-cream);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  padding: var(--spacing-lg);
+  border-radius: var(--border-radius-lg);
+  box-shadow: 0 10px 40px rgba(26, 43, 76, 0.05);
+}
+
+.contact-card h3 {
+  margin-bottom: var(--spacing-xs);
+}
+
+.contact-card p {
+  font-size: 0.95rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: var(--border-radius-md);
+  transition: all 0.2s ease;
+  background-color: #f9f9f9;
+}
+
+.contact-link.whatsapp {
+  background-color: #E8F5E9;
+  color: #2E7D32;
+  border: 1px solid #C8E6C9;
+}
+
+.contact-link.phone {
+  background-color: #E3F2FD;
+  color: #1565C0;
+  border: 1px solid #BBDEFB;
+}
+
+.contact-link:hover {
+  transform: translateX(5px);
+}
+
+.contact-link strong {
+  display: block;
+  font-size: 1rem;
+}
+
+.contact-link span {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.contact-divider {
+  text-align: center;
+  margin: var(--spacing-sm) 0;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  position: relative;
+}
+
+.contact-divider::before,
+.contact-divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 40%;
+  height: 1px;
+  background-color: #eee;
+}
+
+.contact-divider::before { left: 0; }
+.contact-divider::after { right: 0; }
+
+.inquiry-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: var(--border-radius-md);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  background-color: #fff;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-navy);
+}
